@@ -142,20 +142,17 @@ A curated list of the best open-source accounting software, double-entry general
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global accounting software market is estimated at **$22.5 billion to $23.5 billion** in 2026 (growing at a ~7.3%–8.9% CAGR). The sector is **moderately concentrated**: a handful of dominant players (Oracle, Intuit, Sage, Xero) command a large share of enterprise and mid-market revenue, while the SMB and regional compliance segments remain fragmented with many localized and niche cloud providers.
 
-* [Intuit QuickBooks Online](https://intuit.com) - Industry-leading cloud accounting software for small and medium businesses featuring invoicing, expense tracking, payroll, and extensive app integrations.
-
-* [Xero](https://xero.com) - Cloud-based accounting software platform for small businesses offering real-time bank feeds, invoicing, inventory, payroll, and unlimited users.
-
-* [FreshBooks](https://freshbooks.com) - Cloud accounting and invoicing software tailored for freelancers, self-employed professionals, and service-based small businesses.
-
-* [Wave Accounting](https://waveapps.com) - User-friendly cloud accounting, invoicing, and receipt-scanning software designed for freelancers and micro-businesses.
-
-* [Sage Intacct](https://sage.com) - Enterprise cloud financial management and ERP platform built for multi-entity organizations, dimensional reporting, and CFOs.
-
-* [Zoho Books](https://zoho.com) - Comprehensive cloud accounting platform featuring end-to-end bookkeeping, GST/VAT tax compliance, inventory, and tight integration with the Zoho suite.
-
-* [Oracle NetSuite](https://netsuite.com) - Enterprise cloud ERP and financial management suite offering multi-subsidiary consolidation, revenue recognition, and global tax compliance.
-
-* [Kashoo](https://kashoo.com) - Simple cloud accounting software featuring automated bank feeds, smart transaction categorization, invoicing, and double-entry reports.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Annual Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Oracle NetSuite](https://netsuite.com) | Enterprise cloud ERP and financial management suite offering multi-subsidiary consolidation, revenue recognition, and global tax compliance. | Starts at ~$999/month base platform fee + $125–$199/user/month | 14-day free trial (temporary sandbox environment with standard roles) | $57.4B (Oracle Corp., FY25) |
+| [Intuit QuickBooks Online](https://intuit.com) | Industry-leading cloud accounting software for small and medium businesses featuring invoicing, expense tracking, payroll, and extensive app integrations. | Simple Start at $38/month (US list price) | Forever-free tier (1 user, 1 bank account, up to 2 invoices/receipts per month) or 30-day free trial on paid plans | $18.83B (Intuit Inc., FY25) |
+| [Sage Intacct](https://sage.com) | Enterprise cloud financial management and ERP platform built for multi-entity organizations, dimensional reporting, and CFOs. | Starts at ~$11,000–$12,000/year (1 full-access user, 1 entity, core financials) | No self-service free trial; guided live custom demos only | ~$3.28B (Sage Group, FY25) |
+| [Zoho Books](https://zoho.com) | Comprehensive cloud accounting platform featuring end-to-end bookkeeping, GST/VAT tax compliance, inventory, and tight integration with the Zoho suite. | Paid plans start at Standard tier after free cap | Forever-free tier for 1 user + 1 accountant, capped at $50,000 USD (or ₹25 Lakhs in India) annual revenue and 1,000 invoices/year | ~$1.5B (Zoho Corp., FY25) |
+| [Xero](https://xero.com) | Cloud-based accounting software platform for small businesses offering real-time bank feeds, invoicing, inventory, payroll, and unlimited users. | Early/Starter plan at $27–$32/month (varies by region) | 30-day full-featured free trial (no credit card required) | ~$1.23B (Xero Ltd., FY25) |
+| [Wave Accounting](https://waveapps.com) | User-friendly cloud accounting, invoicing, and receipt-scanning software designed for freelancers and micro-businesses. | Pro plan at $19/month ($190/year) | Forever-free Starter plan (unlimited invoicing & double-entry accounting; no automatic bank feeds or OCR receipt scanning) | $122.7M (Wave Financial, FY26) |
+| [FreshBooks](https://freshbooks.com) | Cloud accounting and invoicing software tailored for freelancers, self-employed professionals, and service-based small businesses. | Lite plan at $23/month (up to 5 billable clients) | 30-day full-featured free trial (no credit card required) | ~$75M–$100M est. ($1B valuation) |
+| [Kashoo](https://kashoo.com) | Simple cloud accounting software featuring automated bank feeds, smart transaction categorization, invoicing, and double-entry reports. | Flat-rate plan at $30/month ($27/month billed annually) | 14-day free trial (no credit card required) | ~$800K est. |
